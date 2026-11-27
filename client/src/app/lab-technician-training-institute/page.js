@@ -1,4 +1,3 @@
-"use client";
 import React from "react";
 import BackToTopButton from "@/components/BackToTopButton";
 import Footer from "@/components/Footer";
@@ -7,7 +6,7 @@ import Navbar from "@/components/Navbar";
 // import "react-multi-carousel/lib/styles.css";
 import Link from "next/link";
 
-function page() {
+function Page() {
   return (
     <>
       <Navbar />
@@ -310,4 +309,4 @@ function page() {
   );
 }
 
-export default page;
+export default Page;

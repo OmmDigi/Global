@@ -1,29 +1,11 @@
-"use client";
-import React, { useState } from "react";
+import React from "react";
 import BackToTopButton from "@/components/BackToTopButton";
 import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
-import Carousel from "react-multi-carousel";
+import CourseAccordion from "@/components/CourseAccordion";
 import "react-multi-carousel/lib/styles.css";
-import { FaMinus, FaPlus } from "react-icons/fa";
 
-function page() {
-  const [montessoriTeachers, setMontessoriTeachers] = useState(true);
-  const [seniorTeachers, setSeniorTeachers] = useState(false);
-
-  const handleTeacherShow = () => {
-    setMontessoriTeachers(false);
-  };
-  const handleTeacherClose = () => {
-    setMontessoriTeachers(true);
-  };
-  const handleSeniorTeacherShow = () => {
-    setSeniorTeachers(true);
-  };
-  const handleSeniorTeacherClose = () => {
-    setSeniorTeachers(false);
-  };
-
+function Page() {
   return (
     <>
       <Navbar />
@@ -39,232 +21,204 @@ function page() {
       </div>
 
       <div className="space-y-6 bg-white mt-10">
-        <div className="border border-gray-300 rounded-lg overflow-hidden shadow-md mb-6">
-          <div
-            onClick={
-              montessoriTeachers ? handleTeacherShow : handleTeacherClose
-            }
-            className="bg-blue-800 text-white px-4 py-3 font-bold text-lg flex cursor-pointer"
-          >
-            <div className="pr-4 pt-1">
-              {montessoriTeachers ? <FaMinus /> : <FaPlus />}
+        <CourseAccordion title="Physiotherapy Training" defaultOpen>
+          <section className="grid grid-cols-1 md:grid-cols-12 gap-6 max-w-6xl mx-auto px-4 py-10 bg-white text-gray-800">
+            <div className="md:col-span-5 space-y-6">
+              <img
+                src="image/physiotherapy/physio-tra01.jpg"
+                alt="jun-teach02"
+                className="w-full rounded-lg shadow-md"
+              />
+              <img
+                src="image/physiotherapy/WhatsApp-Image-2024-11-16-at-4.45.39-PM-1063x800.jpeg"
+                alt="jun-teach03"
+                className="w-full rounded-lg shadow-md"
+              />
             </div>
-            Physiotherapy Training
-          </div>
-          {montessoriTeachers && (
-            <section className="grid grid-cols-1 md:grid-cols-12 gap-6 max-w-6xl mx-auto px-4 py-10 bg-white text-gray-800">
-              <div className="md:col-span-5 space-y-6">
-                <img
-                  src="image/physiotherapy/physio-tra01.jpg"
-                  alt="jun-teach02"
-                  className="w-full rounded-lg shadow-md"
-                />
-                <img
-                  src="image/physiotherapy/WhatsApp-Image-2024-11-16-at-4.45.39-PM-1063x800.jpeg"
-                  alt="jun-teach03"
-                  className="w-full rounded-lg shadow-md"
-                />
+
+            <div className="md:col-span-7">
+              <table className="w-full text-sm text-left text-gray-700 border border-gray-200 rounded-md overflow-hidden">
+                <tbody>
+                  <tr className="bg-blue-100">
+                    <td className="px-4 py-2 font-semibold">COURSE NAME:</td>
+                    <td className="px-4 py-2">Physiotherapy Training</td>
+                  </tr>
+                  <tr className="bg-orange-100">
+                    <td className="px-4 py-2 font-semibold">CERTIFICATE:</td>
+                    <td className="px-4 py-2">
+                      1) Certificate in Physiotherapy & Activity Therapy
+                      <br />
+                      2) Diploma in Physiotherapy & Activity Therapy
+                    </td>
+                  </tr>
+                  <tr className="bg-blue-100">
+                    <td className="px-4 py-2 font-semibold">
+                      COURSE DURATION:
+                    </td>
+                    <td className="px-4 py-2"> 1 or 2 Years</td>
+                  </tr>
+                  <tr className="bg-orange-100">
+                    <td className="px-4 py-2 font-semibold">
+                      BOARD AND RECOGNITION:
+                    </td>
+                    <td className="px-4 py-2">
+                      1) BSS Promoted by Govt. of India
+                      <br />
+                      2) ISO Certified Global Technical Institute
+                      <br />
+                      3) World Skill Council (WSC)
+                    </td>
+                  </tr>
+                  <tr className="bg-blue-100">
+                    <td className="px-4 py-2 font-semibold">SESSION:</td>
+                    <td className="px-4 py-2">
+                      3 Sessions (March, July, November)
+                    </td>
+                  </tr>
+                  <tr className="bg-orange-100">
+                    <td className="px-4 py-2 font-semibold">
+                      NO.OF CLASSES:
+                    </td>
+                    <td className="px-4 py-2">
+                      2 Classes per week (Sat & Sun, 11 AM - 5 PM)
+                    </td>
+                  </tr>
+
+                  <tr className="bg-blue-100">
+                    <td className="px-4 py-2 font-semibold">
+                      MINIMUM QUALIFICATION:
+                    </td>
+                    <td className="px-4 py-2">H.S Pass</td>
+                  </tr>
+                  <tr className="bg-orange-100">
+                    <td className="px-4 py-2 font-semibold">
+                      DOCUMENTS REQUIRED:
+                    </td>
+                    <td className="px-4 py-2">
+                      1) Photo (6 Copies)
+                      <br />
+                      2) Attested Copies of Last Passed Marksheet
+                      <br />
+                      3) H.S Admit Card
+                      <br />
+                      4) Any Photo ID Proof
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+
+              <div className="bg-gray-100 p-4 rounded-md">
+                <h4 className="text-blue-800 font-semibold mb-2">
+                  Special Modules for Skill Development:
+                </h4>
+                <p>
+                  1) Personality Development & Grooming Session
+                  <br />
+                  2) Hands-on Practical & Demonstration Classes
+                  <br />
+                  3) Workshop
+                  <br />
+                  4) Clinical Assessment
+                  <br />
+                  5) Patient Assistance Live Session
+                </p>
               </div>
-
-              <div className="md:col-span-7">
-                <table className="w-full text-sm text-left text-gray-700 border border-gray-200 rounded-md overflow-hidden">
-                  <tbody>
-                    <tr className="bg-blue-100">
-                      <td className="px-4 py-2 font-semibold">COURSE NAME:</td>
-                      <td className="px-4 py-2">Physiotherapy Training</td>
-                    </tr>
-                    <tr className="bg-orange-100">
-                      <td className="px-4 py-2 font-semibold">CERTIFICATE:</td>
-                      <td className="px-4 py-2">
-                        1) Certificate in Physiotherapy & Activity Therapy
-                        <br />
-                        2) Diploma in Physiotherapy & Activity Therapy
-                      </td>
-                    </tr>
-                    <tr className="bg-blue-100">
-                      <td className="px-4 py-2 font-semibold">
-                        COURSE DURATION:
-                      </td>
-                      <td className="px-4 py-2"> 1 or 2 Years</td>
-                    </tr>
-                    <tr className="bg-orange-100">
-                      <td className="px-4 py-2 font-semibold">
-                        BOARD AND RECOGNITION:
-                      </td>
-                      <td className="px-4 py-2">
-                        1) BSS Promoted by Govt. of India
-                        <br />
-                        2) ISO Certified Global Technical Institute
-                        <br />
-                        3) World Skill Council (WSC)
-                      </td>
-                    </tr>
-                    <tr className="bg-blue-100">
-                      <td className="px-4 py-2 font-semibold">SESSION:</td>
-                      <td className="px-4 py-2">
-                        3 Sessions (March, July, November)
-                      </td>
-                    </tr>
-                    <tr className="bg-orange-100">
-                      <td className="px-4 py-2 font-semibold">
-                        NO.OF CLASSES:
-                      </td>
-                      <td className="px-4 py-2">
-                        2 Classes per week (Sat & Sun, 11 AM - 5 PM)
-                      </td>
-                    </tr>
-
-                    <tr className="bg-blue-100">
-                      <td className="px-4 py-2 font-semibold">
-                        MINIMUM QUALIFICATION:
-                      </td>
-                      <td className="px-4 py-2">H.S Pass</td>
-                    </tr>
-                    <tr className="bg-orange-100">
-                      <td className="px-4 py-2 font-semibold">
-                        DOCUMENTS REQUIRED:
-                      </td>
-                      <td className="px-4 py-2">
-                        1) Photo (6 Copies)
-                        <br />
-                        2) Attested Copies of Last Passed Marksheet
-                        <br />
-                        3) H.S Admit Card
-                        <br />
-                        4) Any Photo ID Proof
-                      </td>
-                    </tr>
-                  </tbody>
-                </table>
-
-                <div className="bg-gray-100 p-4 rounded-md">
-                  <h4 className="text-blue-800 font-semibold mb-2">
-                    Special Modules for Skill Development:
-                  </h4>
-                  <p>
-                    1) Personality Development & Grooming Session
-                    <br />
-                    2) Hands-on Practical & Demonstration Classes
-                    <br />
-                    3) Workshop
-                    <br />
-                    4) Clinical Assessment
-                    <br />
-                    5) Patient Assistance Live Session
-                  </p>
-                </div>
-              </div>
-            </section>
-          )}
-        </div>
-
-        <div className="border border-gray-300 rounded-lg overflow-hidden shadow-md mb-6">
-          <div
-            onClick={
-              seniorTeachers
-                ? handleSeniorTeacherClose
-                : handleSeniorTeacherShow
-            }
-            className="bg-blue-800 text-white px-4 py-3 font-bold text-lg flex cursor-pointer"
-          >
-            <div className="pr-4 pt-1">
-              {seniorTeachers ? <FaMinus /> : <FaPlus />}
             </div>
-            Bachelor of Physiotherapy
-          </div>
-          {seniorTeachers && (
-            <section className="grid grid-cols-1 md:grid-cols-12 gap-6 max-w-6xl mx-auto px-4 py-10 bg-white text-gray-800">
-              <div className="md:col-span-5 space-y-6">
-                <img
-                  src="/image/physiotherapy/glob-phisio.jpg"
-                  alt="Senior Teacher Training"
-                  className="rounded-lg shadow-md w-full max-w-md"
-                />
-                <img
-                  src="/image/physiotherapy/WhatsApp-Image-2024-11-10-at-2.08.14-PM-1-1063x800.jpeg"
-                  alt="Senior Teacher Training"
-                  className="rounded-lg shadow-md w-full max-w-md"
-                />
+          </section>
+        </CourseAccordion>
+
+        <CourseAccordion title="Bachelor of Physiotherapy">
+          <section className="grid grid-cols-1 md:grid-cols-12 gap-6 max-w-6xl mx-auto px-4 py-10 bg-white text-gray-800">
+            <div className="md:col-span-5 space-y-6">
+              <img
+                src="/image/physiotherapy/glob-phisio.jpg"
+                alt="Senior Teacher Training"
+                className="rounded-lg shadow-md w-full max-w-md"
+              />
+              <img
+                src="/image/physiotherapy/WhatsApp-Image-2024-11-10-at-2.08.14-PM-1-1063x800.jpeg"
+                alt="Senior Teacher Training"
+                className="rounded-lg shadow-md w-full max-w-md"
+              />
+            </div>
+
+            <div className="md:col-span-7">
+              <table className="w-full text-sm text-left text-gray-700 border border-gray-200 rounded-md overflow-hidden">
+                <tbody>
+                  <tr className="bg-blue-100">
+                    <td className="px-4 py-2 font-semibold">COURSE NAME:</td>
+                    <td className="px-4 py-2">
+                      Bachelor in Physiotherapy (BPT)
+                    </td>
+                  </tr>
+                  <tr className="bg-orange-100">
+                    <td className="px-4 py-2 font-semibold">CERTIFICATE:</td>
+                    <td className="px-4 py-2">
+                      Bachelor in Physiotherapy
+                      <br />
+                    </td>
+                  </tr>
+                  <tr className="bg-blue-100">
+                    <td className="px-4 py-2 font-semibold">
+                      COURSE DURATION:
+                    </td>
+                    <td className="px-4 py-2">4 years, 6 Months</td>
+                  </tr>
+                  <tr className="bg-orange-100">
+                    <td className="px-4 py-2 font-semibold">
+                      BOARD AND RECOGNITION:
+                    </td>
+                    <td className="px-4 py-2">
+                      1) ISO Certified Global Technical Institute
+                      <br />
+                      2) UGC Approved Universities
+                    </td>
+                  </tr>
+                  <tr className="bg-blue-100">
+                    <td className="px-4 py-2 font-semibold">SESSION:</td>
+                    <td className="px-4 py-2">1 Session (Aug-Sept)</td>
+                  </tr>
+                  <tr className="bg-orange-100">
+                    <td className="px-4 py-2 font-semibold">
+                      NO.OF CLASSES:
+                    </td>
+                    <td className="px-4 py-2">4 classes per weeks</td>
+                  </tr>
+
+                  <tr className="bg-blue-100">
+                    <td className="px-4 py-2 font-semibold">
+                      MINIMUM QUALIFICATION:
+                    </td>
+                    <td className="px-4 py-2">H.S pass</td>
+                  </tr>
+                  <tr className="bg-orange-100">
+                    <td className="px-4 py-2 font-semibold">
+                      DOCUMENTS REQUIRED:
+                    </td>
+                    <td className="px-4 py-2">
+                      1) Photo (6 Copies)
+                      <br />
+                      2) Attested Copies of Last Passed Marksheet
+                      <br />
+                      3) Madhyamik Admit Card
+                      <br />
+                      4) Any Photo ID Proof
+                      <br />
+                      5) Migration Certificate (Original)
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+
+              <div className="bg-gray-100 p-4 rounded-md">
+                <h4 className="text-blue-800 font-semibold mb-2">
+                  Special Modules for Skill Development:
+                </h4>
+                <p>Personality development and grooming session.</p>
               </div>
-
-              <div className="md:col-span-7">
-                <table className="w-full text-sm text-left text-gray-700 border border-gray-200 rounded-md overflow-hidden">
-                  <tbody>
-                    <tr className="bg-blue-100">
-                      <td className="px-4 py-2 font-semibold">COURSE NAME:</td>
-                      <td className="px-4 py-2">
-                        Васhelor in Physiotherapy (BPT)
-                      </td>
-                    </tr>
-                    <tr className="bg-orange-100">
-                      <td className="px-4 py-2 font-semibold">CERTIFICATE:</td>
-                      <td className="px-4 py-2">
-                        Bachelor in Physiotherapy
-                        <br />
-                      </td>
-                    </tr>
-                    <tr className="bg-blue-100">
-                      <td className="px-4 py-2 font-semibold">
-                        COURSE DURATION:
-                      </td>
-                      <td className="px-4 py-2">4 years, 6 Months</td>
-                    </tr>
-                    <tr className="bg-orange-100">
-                      <td className="px-4 py-2 font-semibold">
-                        BOARD AND RECOGNITION:
-                      </td>
-                      <td className="px-4 py-2">
-                        1) ISO Certified Global Technical Institute
-                        <br />
-                        2) UGC Approved Universities
-                      </td>
-                    </tr>
-                    <tr className="bg-blue-100">
-                      <td className="px-4 py-2 font-semibold">SESSION:</td>
-                      <td className="px-4 py-2">1 Session (Aug-Sept)</td>
-                    </tr>
-                    <tr className="bg-orange-100">
-                      <td className="px-4 py-2 font-semibold">
-                        NO.OF CLASSES:
-                      </td>
-                      <td className="px-4 py-2">4 classes per weeks</td>
-                    </tr>
-
-                    <tr className="bg-blue-100">
-                      <td className="px-4 py-2 font-semibold">
-                        MINIMUM QUALIFICATION:
-                      </td>
-                      <td className="px-4 py-2">H.S pass</td>
-                    </tr>
-                    <tr className="bg-orange-100">
-                      <td className="px-4 py-2 font-semibold">
-                        DOCUMENTS REQUIRED:
-                      </td>
-                      <td className="px-4 py-2">
-                        1) Photo (6 Copies)
-                        <br />
-                        2) Attested Copies of Last Passed Marksheet
-                        <br />
-                        3) Madhyamik Admit Card
-                        <br />
-                        4) Any Photo ID Proof
-                        <br />
-                        5) Migration Certificate (Original)
-                      </td>
-                    </tr>
-                  </tbody>
-                </table>
-
-                <div className="bg-gray-100 p-4 rounded-md">
-                  <h4 className="text-blue-800 font-semibold mb-2">
-                    Special Modules for Skill Development:
-                  </h4>
-                  <p>Personality development and grooming session.</p>
-                </div>
-              </div>
-            </section>
-          )}
-        </div>
+            </div>
+          </section>
+        </CourseAccordion>
       </div>
 
       <section
@@ -363,4 +317,4 @@ function page() {
   );
 }
 
-export default page;
+export default Page;

@@ -1,29 +1,12 @@
-"use client";
-import React, { useState } from "react";
+import React from "react";
 import BackToTopButton from "@/components/BackToTopButton";
 import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
+import CourseAccordion from "@/components/CourseAccordion";
 import "react-multi-carousel/lib/styles.css";
 import Link from "next/link";
-import { FaMinus, FaPlus } from "react-icons/fa";
 
-function page() {
-  const [montessoriTeachers, setMontessoriTeachers] = useState(true);
-  const [seniorTeachers, setSeniorTeachers] = useState(false);
-
-  const handleTeacherShow = () => {
-    setMontessoriTeachers(false);
-  };
-  const handleTeacherClose = () => {
-    setMontessoriTeachers(true);
-  };
-  const handleSeniorTeacherShow = () => {
-    setSeniorTeachers(true);
-  };
-  const handleSeniorTeacherClose = () => {
-    setSeniorTeachers(false);
-  };
-
+function Page() {
   return (
     <>
       <Navbar />
@@ -39,252 +22,227 @@ function page() {
       </div>
 
       <div className="space-y-6 bg-white mt-10">
-        <div className="border border-gray-300 rounded-lg overflow-hidden shadow-md mb-6">
-          <div
-            onClick={
-              montessoriTeachers ? handleTeacherShow : handleTeacherClose
-            }
-            className="bg-blue-800 text-white px-4 py-3 font-bold text-lg flex cursor-pointer"
-          >
-            <div className="pr-4 pt-1">
-              {montessoriTeachers ? <FaMinus /> : <FaPlus />}
+        <CourseAccordion
+          title="Montessori Teachers Training (Pre Primary & Primary)"
+          defaultOpen
+        >
+          <section className="grid grid-cols-1 md:grid-cols-12 gap-6 max-w-6xl mx-auto px-4 py-10 bg-white text-gray-800">
+            <div className="md:col-span-5 space-y-6">
+              <img
+                src="image/teacters-training3.jpg"
+                alt="jun-teach02"
+                className="w-full rounded-lg shadow-md"
+              />
+              <img
+                src="image/trachers-training4.jpg"
+                alt="jun-teach03"
+                className="w-full rounded-lg shadow-md"
+              />
             </div>
-            Montessori Teachers Training (Pre Primary & Primary)
-          </div>
-          {montessoriTeachers && (
-            <section className="grid grid-cols-1 md:grid-cols-12 gap-6 max-w-6xl mx-auto px-4 py-10 bg-white text-gray-800">
-              <div className="md:col-span-5 space-y-6">
-                <img
-                  src="image/teacters-training3.jpg"
-                  alt="jun-teach02"
-                  className="w-full rounded-lg shadow-md"
-                />
-                <img
-                  src="image/trachers-training4.jpg"
-                  alt="jun-teach03"
-                  className="w-full rounded-lg shadow-md"
-                />
+
+            <div className="md:col-span-7">
+              <table className="w-full text-sm text-left text-gray-700 border border-gray-200 rounded-md overflow-hidden">
+                <tbody>
+                  <tr className="bg-blue-100">
+                    <td className="px-4 py-2 font-semibold">COURSE NAME:</td>
+                    <td className="px-4 py-2">
+                      Diploma in Primary Teachers’ Training
+                    </td>
+                  </tr>
+                  <tr className="bg-orange-100">
+                    <td className="px-4 py-2 font-semibold">
+                      BOARD AND RECOGNITION:
+                    </td>
+                    <td className="px-4 py-2">
+                      1) BSS Affiliated by Govt. of India
+                      <br />
+                      2) Certification from World Skill Council (WSC)
+                      <br />
+                      3) ISO Certified Global Technical Institute
+                    </td>
+                  </tr>
+                  <tr className="bg-blue-100">
+                    <td className="px-4 py-2 font-semibold">
+                      NATURE OF CERTIFICATE:
+                    </td>
+                    <td className="px-4 py-2">
+                      Diploma in Primary Teachers&apos; Training
+                    </td>
+                  </tr>
+                  <tr className="bg-orange-100">
+                    <td className="px-4 py-2 font-semibold">
+                      MINIMUM QUALIFICATION:
+                    </td>
+                    <td className="px-4 py-2">Madhyamik / H.S</td>
+                  </tr>
+                  <tr className="bg-blue-100">
+                    <td className="px-4 py-2 font-semibold">
+                      COURSE DURATION:
+                    </td>
+                    <td className="px-4 py-2">1 Year</td>
+                  </tr>
+                  <tr className="bg-orange-100">
+                    <td className="px-4 py-2 font-semibold">
+                      NO.OF CLASSES:
+                    </td>
+                    <td className="px-4 py-2">
+                      3 Classes/Week or Sat–Sun (Online & Offline)
+                    </td>
+                  </tr>
+                  <tr className="bg-blue-100">
+                    <td className="px-4 py-2 font-semibold">SESSION:</td>
+                    <td className="px-4 py-2">
+                      3 Sessions (March, July & November)
+                    </td>
+                  </tr>
+                  <tr className="bg-orange-100">
+                    <td className="px-4 py-2 font-semibold">
+                      DOCUMENTS REQUIRED:
+                    </td>
+                    <td className="px-4 py-2">
+                      1) Photo (6 Copies)
+                      <br />
+                      2) Attested Copies of Last Passed Marksheet
+                      <br />
+                      3) Madhyamik Admit Card
+                      <br />
+                      4) Any Photo ID Proof
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+
+              <div className="bg-gray-100 p-4 rounded-md">
+                <h4 className="text-blue-800 font-semibold mb-2">
+                  Special Modules for Skill Development:
+                </h4>
+                <p>
+                  1) Computer
+                  <br />
+                  2) Spoken English
+                  <br />
+                  3) Grooming & Personality Development
+                  <br />
+                  4) Phonics
+                  <br />
+                  5) Abacus
+                  <br />
+                  6) Practice Teaching
+                  <br />
+                  7) AI Based Smart Class
+                  <br />
+                  8) Interview Session
+                  <br />
+                  9) Workshop
+                  <br />
+                  10) Story Telling Class
+                  <br />
+                  11) Class Management
+                </p>
               </div>
-
-              <div className="md:col-span-7">
-                <table className="w-full text-sm text-left text-gray-700 border border-gray-200 rounded-md overflow-hidden">
-                  <tbody>
-                    <tr className="bg-blue-100">
-                      <td className="px-4 py-2 font-semibold">COURSE NAME:</td>
-                      <td className="px-4 py-2">
-                        Diploma in Primary Teachers’ Training
-                      </td>
-                    </tr>
-                    <tr className="bg-orange-100">
-                      <td className="px-4 py-2 font-semibold">
-                        BOARD AND RECOGNITION:
-                      </td>
-                      <td className="px-4 py-2">
-                        1) BSS Affiliated by Govt. of India
-                        <br />
-                        2) Certification from World Skill Council (WSC)
-                        <br />
-                        3) ISO Certified Global Technical Institute
-                      </td>
-                    </tr>
-                    <tr className="bg-blue-100">
-                      <td className="px-4 py-2 font-semibold">
-                        NATURE OF CERTIFICATE:
-                      </td>
-                      <td className="px-4 py-2">
-                        Diploma in Primary Teachers&apos; Training
-                      </td>
-                    </tr>
-                    <tr className="bg-orange-100">
-                      <td className="px-4 py-2 font-semibold">
-                        MINIMUM QUALIFICATION:
-                      </td>
-                      <td className="px-4 py-2">Madhyamik / H.S</td>
-                    </tr>
-                    <tr className="bg-blue-100">
-                      <td className="px-4 py-2 font-semibold">
-                        COURSE DURATION:
-                      </td>
-                      <td className="px-4 py-2">1 Year</td>
-                    </tr>
-                    <tr className="bg-orange-100">
-                      <td className="px-4 py-2 font-semibold">
-                        NO.OF CLASSES:
-                      </td>
-                      <td className="px-4 py-2">
-                        3 Classes/Week or Sat–Sun (Online & Offline)
-                      </td>
-                    </tr>
-                    <tr className="bg-blue-100">
-                      <td className="px-4 py-2 font-semibold">SESSION:</td>
-                      <td className="px-4 py-2">
-                        3 Sessions (March, July & November)
-                      </td>
-                    </tr>
-                    <tr className="bg-orange-100">
-                      <td className="px-4 py-2 font-semibold">
-                        DOCUMENTS REQUIRED:
-                      </td>
-                      <td className="px-4 py-2">
-                        1) Photo (6 Copies)
-                        <br />
-                        2) Attested Copies of Last Passed Marksheet
-                        <br />
-                        3) Madhyamik Admit Card
-                        <br />
-                        4) Any Photo ID Proof
-                      </td>
-                    </tr>
-                  </tbody>
-                </table>
-
-                <div className="bg-gray-100 p-4 rounded-md">
-                  <h4 className="text-blue-800 font-semibold mb-2">
-                    Special Modules for Skill Development:
-                  </h4>
-                  <p>
-                    1) Computer
-                    <br />
-                    2) Spoken English
-                    <br />
-                    3) Grooming & Personality Development
-                    <br />
-                    4) Phonics
-                    <br />
-                    5) Abacus
-                    <br />
-                    6) Practice Teaching
-                    <br />
-                    7) AI Based Smart Class
-                    <br />
-                    8) Interview Session
-                    <br />
-                    9) Workshop
-                    <br />
-                    10) Story Telling Class
-                    <br />
-                    11) Class Management
-                  </p>
-                </div>
-              </div>
-            </section>
-          )}
-        </div>
-
-        <div className="border border-gray-300 rounded-lg overflow-hidden shadow-md mb-6">
-          <div
-            onClick={
-              seniorTeachers
-                ? handleSeniorTeacherClose
-                : handleSeniorTeacherShow
-            }
-            className="bg-blue-800 text-white px-4 py-3 font-bold text-lg flex cursor-pointer"
-          >
-            <div className="pr-4 pt-1">
-              {seniorTeachers ? <FaMinus /> : <FaPlus />}
             </div>
-            Senior Teachers Training
-          </div>
-          {seniorTeachers && (
-            <section className="grid grid-cols-1 md:grid-cols-12 gap-6 max-w-6xl mx-auto px-4 py-10 bg-white text-gray-800">
-              <div className="md:col-span-5 space-y-6">
-                <img
-                  src="/image/teachers-training5.jpg"
-                  alt="Senior Teacher Training"
-                  className="rounded-lg shadow-md w-full max-w-md"
-                />
-              </div>
+          </section>
+        </CourseAccordion>
 
-              <div className="md:col-span-7">
-                <table className="w-full text-sm text-left text-gray-700 border border-gray-200 rounded-md overflow-hidden">
-                  <tbody>
-                    <tr className="bg-blue-100">
-                      <td className="px-4 py-2 font-semibold">COURSE NAME:</td>
-                      <td className="px-4 py-2">Senior Teachers&apos; Training</td>
-                    </tr>
-                    <tr className="bg-orange-100">
-                      <td className="px-4 py-2 font-semibold">CERTIFICATE:</td>
-                      <td className="px-4 py-2">
-                        Advanced Diploma in Elementary Education
-                      </td>
-                    </tr>
-                    <tr className="bg-blue-100">
-                      <td className="px-4 py-2 font-semibold">
-                        COURSE DURATION:
-                      </td>
-                      <td className="px-4 py-2">2 years</td>
-                    </tr>
-                    <tr className="bg-orange-100">
-                      <td className="px-4 py-2 font-semibold">
-                        BOARD & RECOGNITION:
-                      </td>
-                      <td className="px-4 py-2">
-                        1) BSS Affiliated by Govt. of India
-                        <br />
-                        2) Certification from World Skill Council (WSC)
-                        <br />
-                        3) ISO Certified Global Technical Institute
-                      </td>
-                    </tr>
-                    <tr className="bg-blue-100">
-                      <td className="px-4 py-2 font-semibold">SESSION:</td>
-                      <td className="px-4 py-2">
-                        2 Sessions (May, November)
-                      </td>
-                    </tr>
-                    <tr className="bg-orange-100">
-                      <td className="px-4 py-2 font-semibold">
-                        NO. OF CLASSES:
-                      </td>
-                      <td className="px-4 py-2">
-                        2 Days a Week (Online & Offline)
-                      </td>
-                    </tr>
-                    <tr className="bg-blue-100">
-                      <td className="px-4 py-2 font-semibold">
-                        MINIMUM QUALIFICATION:
-                      </td>
-                      <td className="px-4 py-2">
-                        12th Pass + Completion of Pre & Primary Teacher Training
-                      </td>
-                    </tr>
-                    <tr className="bg-orange-100">
-                      <td className="px-4 py-2 font-semibold">
-                        DOCUMENTS REQUIRED:
-                      </td>
-                      <td className="px-4 py-2">
-                        1) Photo (6 Copies)
-                        <br />
-                        2) Last Passed Mark Sheet (Attested)
-                        <br />
-                        3) Madhyamik Admit Card
-                        <br />
-                        4) Any Photo ID Proof
-                      </td>
-                    </tr>
-                  </tbody>
-                </table>
+        <CourseAccordion title="Senior Teachers Training">
+          <section className="grid grid-cols-1 md:grid-cols-12 gap-6 max-w-6xl mx-auto px-4 py-10 bg-white text-gray-800">
+            <div className="md:col-span-5 space-y-6">
+              <img
+                src="/image/teachers-training5.jpg"
+                alt="Senior Teacher Training"
+                className="rounded-lg shadow-md w-full max-w-md"
+              />
+            </div>
 
-                <div className="bg-gray-100 p-4 rounded-md">
-                  <h4 className="text-blue-800 font-semibold mb-2">
-                    Special Modules for Skill Development:
-                  </h4>
-                  <p>
-                    1) Personality Development & Grooming Session
-                    <br />
-                    2) Class Management System
-                    <br />
-                    3) Special Practical Session
-                    <br />
-                    4) AI Based Smart Class
-                    <br />
-                    5) Interview Related Session
-                  </p>
-                </div>
+            <div className="md:col-span-7">
+              <table className="w-full text-sm text-left text-gray-700 border border-gray-200 rounded-md overflow-hidden">
+                <tbody>
+                  <tr className="bg-blue-100">
+                    <td className="px-4 py-2 font-semibold">COURSE NAME:</td>
+                    <td className="px-4 py-2">Senior Teachers&apos; Training</td>
+                  </tr>
+                  <tr className="bg-orange-100">
+                    <td className="px-4 py-2 font-semibold">CERTIFICATE:</td>
+                    <td className="px-4 py-2">
+                      Advanced Diploma in Elementary Education
+                    </td>
+                  </tr>
+                  <tr className="bg-blue-100">
+                    <td className="px-4 py-2 font-semibold">
+                      COURSE DURATION:
+                    </td>
+                    <td className="px-4 py-2">2 years</td>
+                  </tr>
+                  <tr className="bg-orange-100">
+                    <td className="px-4 py-2 font-semibold">
+                      BOARD & RECOGNITION:
+                    </td>
+                    <td className="px-4 py-2">
+                      1) BSS Affiliated by Govt. of India
+                      <br />
+                      2) Certification from World Skill Council (WSC)
+                      <br />
+                      3) ISO Certified Global Technical Institute
+                    </td>
+                  </tr>
+                  <tr className="bg-blue-100">
+                    <td className="px-4 py-2 font-semibold">SESSION:</td>
+                    <td className="px-4 py-2">
+                      2 Sessions (May, November)
+                    </td>
+                  </tr>
+                  <tr className="bg-orange-100">
+                    <td className="px-4 py-2 font-semibold">
+                      NO. OF CLASSES:
+                    </td>
+                    <td className="px-4 py-2">
+                      2 Days a Week (Online & Offline)
+                    </td>
+                  </tr>
+                  <tr className="bg-blue-100">
+                    <td className="px-4 py-2 font-semibold">
+                      MINIMUM QUALIFICATION:
+                    </td>
+                    <td className="px-4 py-2">
+                      12th Pass + Completion of Pre & Primary Teacher Training
+                    </td>
+                  </tr>
+                  <tr className="bg-orange-100">
+                    <td className="px-4 py-2 font-semibold">
+                      DOCUMENTS REQUIRED:
+                    </td>
+                    <td className="px-4 py-2">
+                      1) Photo (6 Copies)
+                      <br />
+                      2) Last Passed Mark Sheet (Attested)
+                      <br />
+                      3) Madhyamik Admit Card
+                      <br />
+                      4) Any Photo ID Proof
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+
+              <div className="bg-gray-100 p-4 rounded-md">
+                <h4 className="text-blue-800 font-semibold mb-2">
+                  Special Modules for Skill Development:
+                </h4>
+                <p>
+                  1) Personality Development & Grooming Session
+                  <br />
+                  2) Class Management System
+                  <br />
+                  3) Special Practical Session
+                  <br />
+                  4) AI Based Smart Class
+                  <br />
+                  5) Interview Related Session
+                </p>
               </div>
-            </section>
-          )}
-        </div>
+            </div>
+          </section>
+        </CourseAccordion>
       </div>
 
       <section className="container mx-auto px-4 py-8 bg-white text-gray-800">
@@ -499,4 +457,4 @@ function page() {
   );
 }
 
-export default page;
+export default Page;
