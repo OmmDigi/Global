@@ -330,6 +330,33 @@ function Page() {
               Enroll Now
             </Link>
           </div>
+
+          <div className="space-y-3 pt-4 text-gray-800">
+            <p>
+              <span className="font-bold">Name</span> : Global Technical
+              Institute – ECG Technician Training Institute in Kolkata
+              <br />
+              <span className="font-bold">Address</span> : 16 C Haramohon,
+              Rakhal Ghosh Lane, Haramohon, Beleghata, Kolkata, West Bengal
+              700085
+              <br />
+              <span className="font-bold">Phn No</span> : 075969 71701
+              <br />
+              <span className="font-bold">Map</span> :
+            </p>
+            <div className="relative w-full h-56 sm:h-64 md:h-72 rounded-xl overflow-hidden border border-gray-200 bg-neutral-900">
+              <iframe
+                title="Global Technical Institute – ECG Technician Training Institute in Kolkata"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3684.2531349795013!2d88.3843908!3d22.5696339!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a0277efb3ea5577%3A0x44e306d8bfacaccd!2sGlobal%20Technical%20Institute%20-%20ECG%20Technician%20Training%20Institute%20in%20Kolkata!5e0!3m2!1sen!2sin!4v1796643337330!5m2!1sen!2sin"
+                width="100%"
+                height="100%"
+                style={{ border: 0 }}
+                allowFullScreen
+                loading="lazy"
+                referrerPolicy="strict-origin-when-cross-origin"
+              />
+            </div>
+          </div>
         </div>
       </div>
 

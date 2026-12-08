@@ -156,6 +156,32 @@ function Page() {
               Contact Us
             </Link>
           </div>
+
+          <div className="space-y-3 mt-8 text-gray-800">
+            <p>
+              <span className="font-bold">Name</span> : Global Technical
+              Institute – CMS-ED Training Institute
+              <br />
+              <span className="font-bold">Address</span> : 17A, Hara Mohan Ghosh
+              Ln, Phoolbagan, Beleghata, Kolkata, West Bengal 700085, India
+              <br />
+              <span className="font-bold">Contact No</span> : 092301 13485
+              <br />
+              <span className="font-bold">Map</span> :
+            </p>
+            <div className="relative w-full h-56 sm:h-64 md:h-72 rounded-xl overflow-hidden border border-gray-200 bg-neutral-900">
+              <iframe
+                title="Global Technical Institute – CMS-ED Training Institute"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3684.211608649085!2d88.3865014!3d22.5711876!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a0277baaa17e557%3A0x3567f86651e53142!2sGlobal%20Technical%20Institute%20-%20CMS-ED%20Training%20Institute!5e0!3m2!1sen!2sin!4v1796642127779!5m2!1sen!2sin"
+                width="100%"
+                height="100%"
+                style={{ border: 0 }}
+                allowFullScreen
+                loading="lazy"
+                referrerPolicy="strict-origin-when-cross-origin"
+              />
+            </div>
+          </div>
         </div>
       </div>
 
