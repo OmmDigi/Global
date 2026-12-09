@@ -5,6 +5,7 @@ import Footer from "@/components/Footer";
 import BackToTopButton from "@/components/BackToTopButton";
 import "@/app/blog_content.css";
 import Link from "next/link";
+import { getCurrentPageMeta } from "@/lib/metaApi";
 
 async function getPost(slug) {
   const res = await fetch(
@@ -20,6 +21,11 @@ async function getPost(slug) {
 }
 
 export async function generateMetadata({ params }) {
+  // A post added to the Meta Admin panel takes its SEO from there (see src/app/layout.js);
+  // other posts keep the meta generated from WordPress below.
+  const panelMeta = await getCurrentPageMeta();
+  if (panelMeta?.page.registered) return {};
+
   const { slug } = await params;
   const post = await getPost(slug);
 
@@ -42,6 +48,8 @@ export async function generateMetadata({ params }) {
       description,
       images: post.thumbnail ? [post.thumbnail] : [],
     },
+    // Drop the panel's site-wide X card so Next.js fills it from this post's Open Graph.
+    twitter: null,
   };
 }
 
