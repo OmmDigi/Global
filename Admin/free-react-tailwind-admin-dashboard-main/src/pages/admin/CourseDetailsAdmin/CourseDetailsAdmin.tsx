@@ -1059,7 +1059,7 @@ export default function CourseDetailsAdmin() {
                                     //   : "")
                                   }
                                   onChange={(e) => handlePaymentType(e, item)}
-                                  className="w-25 px-2 py-2  bg-gray-100  pr-2 text-sm border-gray-300   hover:border-gray-200   dark:hover:border-gray-800    dark:border-gray-600 rounded-md dark:bg-gray-900 focus:outline-none focus:ring-2 focus:ring-blue-500 dark:text-gray-300 text-gray-700"
+                                  className="w-25 px-2 py-2 text-sm font-semibold cursor-pointer rounded-md border-2 border-amber-600 bg-amber-200 text-gray-900 shadow-md hover:bg-amber-300 hover:border-amber-700 dark:bg-amber-400 dark:border-amber-200 dark:text-gray-900 dark:hover:bg-amber-300 focus:outline-none focus:ring-4 focus:ring-blue-600"
                                 >
                                   <option value="">Mode</option>
                                   <option value="Online">Online</option>
@@ -1080,7 +1080,7 @@ export default function CourseDetailsAdmin() {
                                       handleDateChange(date)
                                     }
                                     dateFormat="dd-MM-yyyy"
-                                    className="w-25 border rounded px-1 py-1"
+                                    className="w-25 px-1 py-1 font-semibold cursor-pointer rounded-md border-2 border-sky-700 bg-sky-200 text-gray-900 shadow-md hover:bg-sky-300 hover:border-sky-800 dark:bg-sky-300 dark:border-sky-100 dark:text-gray-900 dark:hover:bg-sky-200 focus:outline-none focus:ring-4 focus:ring-blue-800"
                                     placeholderText="dd-mm-yyyy"
                                   />
                                 </div>
@@ -1114,7 +1114,7 @@ export default function CourseDetailsAdmin() {
                                           handleDateChange(date)
                                         }
                                         dateFormat="dd-MM-yyyy"
-                                        className="w-25 border mr-2 rounded px-1 py-1"
+                                        className="w-25 mr-2 px-1 py-1 font-semibold cursor-pointer rounded-md border-2 border-sky-700 bg-sky-200 text-gray-900 shadow-md hover:bg-sky-300 hover:border-sky-800 dark:bg-sky-300 dark:border-sky-100 dark:text-gray-900 dark:hover:bg-sky-200 focus:outline-none focus:ring-4 focus:ring-blue-800"
                                         placeholderText="dd-mm-yyyy"
                                       />
                                     </div>
